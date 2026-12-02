@@ -1,3 +1,18 @@
+## 0.14.0 (12/01/2026)
+### New Content
+- Completed map: co-op-dng/nw/g/room-nw7
+- Added ability to sit on table in mba-lobby if XPC is installed and if playing as Triblader2/3/4/5 (singleplayer only)
+### Changes
+- Deleted unused file "mba-lobby - Copy.json"
+- Added BounceBlock base tiles to map tileset co-op-dungeon-outer
+- Desaturated the WavePushPullBlock sprite in map style co-op-outer
+- Added moving shadow under extendable OLP in map intro-rooms.room-2
+- Added jump platform on the left side of g.room-nw2 to handle unintended method of passing through a moving SlidingP
+### Fixes
+- Fixed missing water tiles behind chest platform in map g.room-nw4
+- Fixed missing collision for d1 building in map g.room-nw5
+- Fixed layering issues on backside of d1 building in map g.room-nw5
+
 ## 0.13.2 (11/21/2026)
 ### New Content
 - Added map: co-op-dng/nw/g/room-nw7 (incomplete)

@@ -1079,6 +1079,167 @@
             "startCondition": "tmp.characterSelect"
           }
         }
+      },
+      {
+        "type": "ADD_ARRAY_ELEMENT",
+        "content": {
+          "type": "Prop",
+          "x": 320,
+          "y": 252,
+          "level": {
+            "level": 0,
+            "offset": 8
+          },
+          "settings": {
+            "name": "sitTable",
+            "interact": {
+              "icon": "INFO",
+              "hoverText": {
+                "en_US": "Sit Down",
+                "langUid": 40,
+                "de_DE": "Sit Down",
+                "ja_JP": "Sit Down",
+                "ko_KR": "Sit Down",
+                "zh_CN": "Sit Down",
+                "zh_TW": "Sit Down"
+              },
+              "event": [
+                {
+                  "type": "CHANGE_VAR_BOOL",
+                  "varName": "tmp.sittingTable",
+                  "changeType": "set",
+                  "value": true
+                }
+              ]
+            },
+            "permaEffect": {
+              "sheet": "drops",
+              "name": "blink"
+            },
+            "mapId": 99,
+            "propType": {
+              "sheet": "invisible",
+              "name": "invisible1"
+            },
+            "propAnim": "",
+            "condAnims": [],
+            "spawnCondition": "!tmp.sittingTable && (player.entity.name == 'triblader2' || player.entity.name == 'triblader3' || player.entity.name == 'triblader4' || player.entity.name == 'triblader5')"
+          }
+        }
+      },
+      {
+        "type": "ADD_ARRAY_ELEMENT",
+        "content": {
+          "type": "EventTrigger",
+          "x": 320,
+          "y": 320,
+          "level": 0,
+          "settings": {
+            "endCondition": "false",
+            "event": [
+              {
+                "type": "WAIT",
+                "time": 0.1
+              },
+              {
+                "entity": {
+                  "player": true
+                },
+                "action": [
+                  {
+                    "value": true,
+                    "type": "SET_SLIP_THROUGH"
+                  },
+                  {
+                    "type": "SET_POS",
+                    "newPos": {
+                      "x": 330,
+                      "y": 260,
+                      "z": 8
+                    }
+                  },
+                  {
+                    "face": "SOUTH_EAST",
+                    "rotate": true,
+                    "rotateSpeed": 1,
+                    "type": "SET_FACE"
+                  },
+                  {
+                    "type": "SHOW_ANIMATION",
+                    "anim": "sitGround",
+                    "wait": false
+                  },
+                  {
+                    "type": "WAIT",
+                    "time": 0.1
+                  }
+                ],
+                "repeating": false,
+                "wait": true,
+                "keepState": true,
+                "immediately": false,
+                "type": "DO_ACTION"
+              },
+              {
+                "type": "SET_VAR_ENTITY_STAT",
+                "entity": {
+                  "player": true
+                },
+                "stat": "BOTTOM_POS",
+                "varName": "tmp.tPos"
+              },
+              {
+                "name": "LOOP_START",
+                "type": "LABEL"
+              },
+              {
+                "type": "SET_VAR_ENTITY_STAT",
+                "entity": {
+                  "player": true
+                },
+                "stat": "BOTTOM_POS",
+                "varName": "tmp.tPos2"
+              },
+              {
+                "type": "IF",
+                "condition": "tmp.tPos.x == tmp.tPos2.x && tmp.tPos.y == tmp.tPos2.y",
+                "thenStep": [
+                  {
+                    "type": "WAIT",
+                    "time": 0.1
+                  },
+                  {
+                    "name": "LOOP_START",
+                    "type": "GOTO_LABEL"
+                  }
+                ]
+              },
+              {
+                "entity": {
+                  "player": true
+                },
+                "action": [
+                  {
+                    "type": "RESET_ACTOR"
+                  }
+                ],
+                "type": "DO_ACTION",
+                "wait": true
+              },
+              {
+                "type": "CHANGE_VAR_BOOL",
+                "varName": "tmp.sittingTable",
+                "changeType": "set",
+                "value": false
+              }
+            ],
+            "mapId": 98,
+            "name": "tableEvent",
+            "startCondition": "tmp.sittingTable",
+            "triggerType": "ALWAYS",
+            "eventType": "INTERRUPTABLE"
+          }
+        }
       }
     ]
   },
