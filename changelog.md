@@ -1,3 +1,14 @@
+## 0.15.0 (12/05/2026)
+### New Content
+- Added map: co-op-dng/nw/g/room-nw8
+- Added map: co-op-dng/nw/g/room-nw9 (incomplete)
+### Changes
+- Overhauled AntiCompressor layout in map g.room-nw7
+- Changed door d3 in map g.room-nw4 to use unlock condition maps.coOpDng/nw/g/roomNw5.d2Unlock
+- Fixed door unlock WAIT delay in map g.room-nw7 event bounceDone
+### Fixes
+- Fixed a GlowingLine being on a wrong elevation level in maps g.room-nw2 and g.room-nw3
+
 ## 0.14.0 (12/01/2026)
 ### New Content
 - Completed map: co-op-dng/nw/g/room-nw7
