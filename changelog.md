@@ -1,3 +1,11 @@
+## 0.15.1 (12/07/2026)
+### New Content
+- Completed functionality for map co-op-dng/nw/g/room-nw9 (not decorated)
+### Changes
+- Deleted maps room-nw1-OLD.json and room-nw4-OLD.json
+- The DynamicPlatform in map g.room-nw8 now moves slightly faster
+- Added a ScalableProp test to the MBA dev room
+
 ## 0.15.0 (12/05/2026)
 ### New Content
 - Added map: co-op-dng/nw/g/room-nw8
