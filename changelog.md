@@ -1,3 +1,9 @@
+## 0.16.0 (12/17/2026)
+### New Content
+- Added map: co-op-dng/nw/g/room-nw10
+### Changes
+- Changed door d6 in map g.room-nw9 to use unlock condition maps.coOpDng/nw/g/roomNw10.doorUnlock
+
 ## 0.15.1 (12/07/2026)
 ### New Content
 - Completed functionality for map co-op-dng/nw/g/room-nw9 (not decorated)
